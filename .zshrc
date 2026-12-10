@@ -63,8 +63,8 @@ alias vim="nvim"
 
 alias zen="zen-browser"
 
-export BROWSER=brave
-export XDG_DEFAULT_BROWSER=brave
+export BROWSER=zen-browser
+export XDG_DEFAULT_BROWSER=zen-browser
 
 export GTK_IM_MODULE=wayland
 
