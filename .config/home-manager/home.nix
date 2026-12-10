@@ -7,7 +7,7 @@ in
 {
   home.username = "bowluckie";
   home.homeDirectory = "/home/bowluckie";
-  home.stateVersion = "26.05";
+  home.stateVersion = "25.11";
 
   programs.git = {
     enable = true;

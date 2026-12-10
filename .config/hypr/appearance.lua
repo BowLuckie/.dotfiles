@@ -1,58 +1,58 @@
 hl.monitor({
-	output = "",
-	mode = "preferred",
-	position = "auto",
-	scale = "auto",
+    output = "",
+    mode = "preferred",
+    position = "auto",
+    scale = 1.0,
 })
 
 hl.config({
-	general = {
-		gaps_in = 0,
-		gaps_out = 0,
+    general = {
+        gaps_in = 0,
+        gaps_out = 0,
 
-		border_size = 1,
+        border_size = 1,
 
-		col = {
-			active_border = "#7c6f64aa",
-			inactive_border = "#00000000",
-		},
+        col = {
+            active_border = "#7c6f64aa",
+            inactive_border = "#00000000",
+        },
 
-		snap = {
-			enabled = true,
-		},
+        snap = {
+            enabled = true,
+        },
 
-		resize_on_border = false,
+        resize_on_border = false,
 
-		allow_tearing = false,
+        allow_tearing = false,
 
-		layout = "dwindle",
-	},
+        layout = "dwindle",
+    },
 
-	decoration = {
-		rounding = 0,
-		rounding_power = 1,
+    decoration = {
+        rounding = 0,
+        rounding_power = 1,
 
-		active_opacity = 1.0,
-		inactive_opacity = 1.0,
+        active_opacity = 1.0,
+        inactive_opacity = 1.0,
 
-		shadow = {
-			enabled = true,
-			range = 4,
-			render_power = 3,
-			color = "0xee1a1a1a",
-		},
+        shadow = {
+            enabled = true,
+            range = 4,
+            render_power = 3,
+            color = "0xee1a1a1a",
+        },
 
-		blur = {
-			enabled = true,
-			size = 3,
-			passes = 1,
-			vibrancy = 0.1696,
-		},
-	},
+        blur = {
+            enabled = true,
+            size = 3,
+            passes = 1,
+            vibrancy = 0.1696,
+        },
+    },
 
-	animations = {
-		enabled = true,
-	},
+    animations = {
+        enabled = true,
+    },
 })
 
 -- Animation curves
@@ -84,33 +84,33 @@ hl.animation({ leaf = "zoomFactor", enabled = true, speed = 7, bezier = "quick" 
 
 -- Layouts
 hl.config({
-	dwindle = {
-		preserve_split = true,
-	},
+    dwindle = {
+        preserve_split = true,
+    },
 })
 
 hl.config({
-	master = {
-		new_status = "master",
-	},
+    master = {
+        new_status = "master",
+    },
 })
 
 hl.config({
-	scrolling = {
-		fullscreen_on_one_column = true,
-	},
+    scrolling = {
+        fullscreen_on_one_column = true,
+    },
 })
 
 -- Misc
 hl.config({
-	misc = {
-		force_default_wallpaper = 0,
-		disable_hyprland_logo = true,
-	},
+    misc = {
+        force_default_wallpaper = 0,
+        disable_hyprland_logo = true,
+    },
 })
 
 hl.config({
-	layers = {
-		allow_new_top_layers_over_existing_fullscreen = true,
-	},
+    layers = {
+        allow_new_top_layers_over_existing_fullscreen = true,
+    },
 })

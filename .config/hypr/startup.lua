@@ -11,10 +11,12 @@ hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("PATH", os.getenv("HOME") .. "/.local/bin:" .. os.getenv("HOME") .. "/bin:/usr/local/bin:/usr/bin")
 hl.env("PATH", home .. "/.local/bin:" .. home .. "/bin:" .. home .. "/.config/hypr/scripts:/usr/local/bin:/usr/bin")
 
-hl.config({
-    plugin = {
-        overview = {
-            overrideGaps = false,
+if hl.plugin.overview then
+    hl.config({
+        plugin = {
+            overview = {
+                overrideGaps = false,
+            },
         },
-    },
-})
+    })
+end

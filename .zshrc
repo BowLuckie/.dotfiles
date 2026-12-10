@@ -122,7 +122,7 @@ fi
 
 eval "$(zoxide init zsh)"
 
-. "$HOME/.cargo/env"
+[ -f "$HOME/.cargo/env" ] && source "$HOME/.cargo/env"
 
 hash -d hypr=~/.config/hypr/
 
