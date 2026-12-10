@@ -54,6 +54,7 @@ gnome-user-docs
 gnome-user-share
 gnome-weather
 greetd
+greetd-regreet
 greetd-tuigreet
 grilo-plugins
 grub
@@ -91,10 +92,12 @@ loupe
 lunar-client-bin
 malcontent
 mandoc
+mangohud
 nautilus
 neovim
 networkmanager
 nix
+noto-fonts
 npm
 nwg-look
 odin
@@ -138,7 +141,9 @@ tecla
 thunar
 tmux
 tree-sitter-cli
+ttf-dejavu
 ttf-jetbrains-mono-nerd
+ttf-liberation
 tumbler
 unzip
 usbutils
@@ -148,12 +153,14 @@ vulkan-radeon
 vulkan-tools
 waybar
 wev
+woff2-font-awesome
 xdg-desktop-portal-gnome
 xdg-desktop-portal-hyprland
 yay
 yay-debug
 yazi
 yelp
+yt-dlp
 zen-browser-bin
 zoxide
 zsh
