@@ -9,3 +9,6 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
+[user]
+	name = bowluckie
+	email = bowluckie@gmail.com

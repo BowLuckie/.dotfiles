@@ -77,6 +77,7 @@ esac
 export PATH=$HOME/go/bin:$PATH
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/bin/:$PATH"
+export PATH="$HOME/.nix-profile/bin:$PATH"
 
 export XDG_SESSION_TYPE=wayland
 export GDK_SCALE=1
@@ -131,13 +132,8 @@ export HYPRLAND_INSTANCE_SIGNATURE=$(
     sed -n 's/^HYPRLAND_INSTANCE_SIGNATURE=//p'
 )
 
-export PATH="$HOME/.local/bin:$PATH"
 
 alias multibar="$HOME/.dotfiles/.config/hypr/scripts/multibar" 
 
 # NichePods
 export TARGET_BT_MAC="20:F4:D4:47:44:84"
-
-
-# Added by Antigravity CLI installer
-export PATH="/home/bowluckie/.local/bin:$PATH"

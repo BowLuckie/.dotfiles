@@ -9,16 +9,6 @@ in
   home.homeDirectory = "/home/bowluckie";
   home.stateVersion = "25.11";
 
-  programs.git = {
-    enable = true;
-    settings = {
-      user.name = "bowluckie";
-      user.email = "bowluckie@gmail.com";
-      init.defaultBranch = "main";
-      push.autoSetupRemote = true;
-    };
-  };
-
   xdg.configFile = {
     "ghostty".source = link ".config/ghostty";
     "btop".source = link ".config/btop";
