@@ -137,3 +137,7 @@ alias multibar="$HOME/.dotfiles/.config/hypr/scripts/multibar"
 
 # NichePods
 export TARGET_BT_MAC="20:F4:D4:47:44:84"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/bowluckie/.local/bin:$PATH"
