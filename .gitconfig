@@ -3,3 +3,9 @@
     line-numbers = true
     minus-style = syntax "#3c1f1e"
     plus-style = syntax "#32361a"
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential

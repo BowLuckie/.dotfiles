@@ -13,48 +13,20 @@
     ],
     "modules-right": [
         "wlr/taskbar",
-        "custom/bluetooth",
         "memory"
     ],
     "clock": {
-        "format": "{:%I:%M %p}",
-        "format-alt": "{:%a %d %b, %I:%M:%S %p}",
-        "tooltip-format": "<tt>{calendar}</tt>"
-    },
-    "tray": {
-        "icon-size": 16,
-        "rotate": 0,
-        "spacing": 5
+        "format": "{:%d - %I:%M}",
+        "tooltip-format": "{:%d} <tt>{calendar}</tt>"
     },
     "memory": {
         "interval": 30,
-        "format": "  {used:0.1f}G/{total:0.1f}G",
-        "max-length": 20
-    },
-    "custom/bluetooth": {
-        "format": "󰂯",
-        "tooltip": "Toggle Target Bluetooth",
-        "on-click": "btcon"
-    },
-    "mpris": {
-        "format": "{player_icon}  {dynamic}",
-        "format-paused": "{status_icon} {dynamic}",
-        "format-stopped": "",
-        "ignore-list": [
-            "vesktop"
-        ],
-        "player-icons": {
-            "default": "",
-            "spotify": "",
-            "vlc": "",
-            "mpv": ""
-        },
-        "max-length": 40,
-        "tooltip": true
+        "format": "  {used:0.1f}G/{total:0.1f}G"
     },
     "hyprland/workspaces": {
         "format": "{icon}",
         "on-click": "activate",
+        "sort-by-number": true,
         "format-icons": {
             "1": "1",
             "2": "2",
@@ -64,31 +36,8 @@
             "6": "6",
             "7": "7",
             "8": "8",
-            "9": "9",
-            "10": "10",
-            "11": "11",
-            "12": "12",
-            "13": "13",
-            "14": "14",
-            "15": "15",
-            "16": "16",
-            "17": "17",
-            "18": "18",
-            "19": "19",
-            "20": "20"
-        },
-        "active": "",
-        "sort-by-number": true
-    },
-    "custom/updates": {
-        "exec": "systemupdate.sh",
-        "return-type": "json",
-        "format": "{}",
-        "rotate": 0,
-        "on-click": "hyprctl dispatch exec 'systemupdate.sh up'",
-        "interval": 43200,
-        "tooltip": true,
-        "signal": 20
+            "9": "9"
+        }
     },
     "wlr/taskbar": {
         "format": "{icon}",
@@ -100,7 +49,6 @@
         "ignore-list": [
             "kitty",
             "vesktop"
-        ],
-        "markup": true
+        ]
     }
 }

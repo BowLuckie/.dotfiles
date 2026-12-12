@@ -33,6 +33,20 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 
+vim.api.nvim_create_autocmd("TextYankPost", {
+  callback = function()
+    vim.hl.hl_op({
+      higroup = "YankHighlight",
+      timeout = 200,
+    })
+  end,
+  desc = "Highlight yanked text",
+})
+
+vim.api.nvim_set_hl(0, "YankHighlight", {
+  bg = "#d65d0e",
+})
+
 local aliases = { "CountLines", "CL", "LC" }
 
 for _, name in ipairs(aliases) do
@@ -48,16 +62,6 @@ for _, name in ipairs(aliases) do
     vim.notify(string.format("*.%s lines: %d (%d files)", ext, total, #files), vim.log.levels.INFO)
   end, { nargs = 1 })
 end
-
-vim.api.nvim_create_autocmd("TextYankPost", {
-  callback = function()
-    vim.highlight.on_yank({
-      higroup = "IncSearch",
-      timeout = 200,
-      on_visual = true,
-    })
-  end,
-})
 
 vim.api.nvim_create_autocmd("BufReadPost", {
   callback = function(args)

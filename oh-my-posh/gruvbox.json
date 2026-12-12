@@ -1,11 +1,11 @@
 {
   "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
   "palette": {
-        "os": "#a89984",
-        "closer": "p:os",
-        "pink": "#d3869b",
-        "lavender": "#8ec07c",
-        "blue":  "#83a598"
+    "os": "#a89984",
+    "closer": "p:os",
+    "pink": "#d3869b",
+    "lavender": "#8ec07c",
+    "blue": "#83a598"
   },
   "blocks": [
     {
@@ -40,8 +40,6 @@
             "branch_icon": "\ue725 ",
             "cherry_pick_icon": "\ue29b ",
             "commit_icon": "\uf417 ",
-            "fetch_status": false,
-            "fetch_upstream_icon": false,
             "merge_icon": "\ue727 ",
             "no_commits_icon": "\uf0c3 ",
             "rebase_icon": "\ue728 ",
