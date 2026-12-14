@@ -1,3 +1,11 @@
+-- /etc/greetd/config.toml
+-- [terminal]
+-- vt = 1
+--
+-- [default_session]
+-- command = "start-hyprland -- -c /home/bowluckie/.dotfiles/greeter/hyprland.lua"
+-- user = "greeter"
+
 hl.config({
 	general = {
 		gaps_in = 0,

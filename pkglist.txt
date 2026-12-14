@@ -59,6 +59,7 @@ npm
 nwg-look
 odin
 opam
+openai-codex
 opencode
 openssh
 overskride
@@ -104,6 +105,7 @@ vulkan-radeon
 vulkan-tools
 waybar
 wev
+wiremix
 wlr-randr
 woff2-font-awesome
 xdg-desktop-portal-hyprland
