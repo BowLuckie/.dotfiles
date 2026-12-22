@@ -57,11 +57,15 @@ return {
         },
         git_status = {
           symbols = {
+            added = "A",
             unstaged = "",
             staged = "S",
             untracked = "N",
             modified = "M",
             deleted = "D",
+            renamed = "R",
+            ignored = "I",
+            conflict = "C",
           },
         },
       },

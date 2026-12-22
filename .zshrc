@@ -78,6 +78,7 @@ export PATH=$HOME/go/bin:$PATH
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/bin/:$PATH"
 export PATH="$HOME/.nix-profile/bin:$PATH"
+export PATH="$HOME/aseprite/build/bin/:$PATH"
 
 export XDG_SESSION_TYPE=wayland
 export GDK_SCALE=1

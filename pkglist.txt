@@ -51,7 +51,9 @@ lunar-client-bin
 mako
 mandoc
 mangohud
+mtr
 neovim
+nethogs
 networkmanager
 nix
 noto-fonts
@@ -60,6 +62,7 @@ nwg-look
 odin
 opam
 openai-codex
+openbsd-netcat
 opencode
 openssh
 overskride
@@ -71,9 +74,11 @@ pipewire-alsa
 pipewire-jack
 pipewire-pulse
 prettier
+python-pipx
 qt5-wayland
 qt6-wayland
 ranger
+reflector
 ripgrep
 rofi
 ruff
@@ -90,7 +95,9 @@ stylua
 sudo
 swaybg
 swayosd
+syncthing
 thunar
+tiled
 tmux
 tree-sitter-cli
 ttf-dejavu

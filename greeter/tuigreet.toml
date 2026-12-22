@@ -1,0 +1,44 @@
+[display]
+show_time = true
+time_format = "%a %d %b  %H:%M"
+greeting = "Welcome back."
+align_greeting = "center"
+issue = false
+
+[layout]
+width = 48
+window_padding = 1
+container_padding = 2
+prompt_padding = 1
+
+[layout.widgets]
+time_position = "top"
+status_position = "bottom"
+
+[remember]
+username = true
+session = true
+
+[secret]
+mode = "characters"
+characters = "*"
+
+[theme]
+border = "white"
+text = "bright-white"
+time = "bright-black"
+container = "black"
+title = "bright-magenta"
+greet = "bright-white"
+prompt = "bright-blue"
+input = "bright-white"
+action = "bright-black"
+button = "bright-cyan"
+
+[[outputs]]
+connector = "HDMI-A-1"
+primary = true
+
+[[outputs]]
+connector = "DP-2"
+enabled = false

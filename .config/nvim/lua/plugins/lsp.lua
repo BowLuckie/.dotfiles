@@ -158,6 +158,8 @@ return {
           cmd = { "clangd", "--background-index", "--clang-tidy", "--header-insertion=iwyu" },
         },
 
+        gopls = {},
+
         ols = {
           mason = false,
         },
@@ -224,10 +226,6 @@ return {
           local fn = key[2]
           local rhs = fn
 
-          -- Check support when the key is pressed instead of at attach time.
-          -- Some servers (jdtls, for example) register their capabilities
-          -- dynamically after LspAttach, so gating here would leave the buffer
-          -- without any LSP maps.
           if method and type(fn) == "function" then
             rhs = function()
               if vim.tbl_isempty(vim.lsp.get_clients({ bufnr = 0, method = method })) then

@@ -31,7 +31,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("swaybg -o HDMI-A-1 -c '#282828'")
 
 	hl.exec_cmd(
-		"ghostty --config-default-files=false --config-file=/home/bowluckie/.dotfiles/.config/ghostty/config.ghostty --title=tuigreet -e tuigreet --cmd start-hyprland; "
+		"ghostty --config-default-files=false --config-file=/home/bowluckie/.dotfiles/.config/ghostty/config.ghostty --title=tuigreet -e tuigreet --config /home/bowluckie/.dotfiles/greeter/tuigreet.toml --cmd start-hyprland; "
 			.. "hyprctl dispatch 'hl.dsp.exit()'"
 	)
 	-- cage -s -- ghostty --config-default-files=false --config-file=/etc/greetd/ghostty.conf -e tuigreet --cmd start-hyprland --mock
