@@ -5,6 +5,35 @@
 -- })
 local auto_save = vim.api.nvim_create_augroup("AutoSave", { clear = true })
 
+vim.api.nvim_create_autocmd("Syntax", {
+  callback = function(args)
+    if args.match == "" or args.match == "OFF" or args.match == "off" then
+      return
+    end
+    -- Top-level only: don't override punctuation inside strings or comments.
+    vim.cmd([[syntax match LegacyPunctuation /[()\[\]{},;:.]/]])
+  end,
+  desc = "Highlight punctuation in legacy syntax files",
+})
+
+-- Keep distinct filetypes so C language servers don't attach.
+vim.filetype.add({
+  extension = {
+    spwn = "spwn",
+    un = "un",
+  },
+})
+
+vim.treesitter.language.register("c", "un")
+
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "un",
+  callback = function(args)
+    vim.bo[args.buf].syntax = "c"
+  end,
+  desc = "Use C syntax highlighting for UN files",
+})
+
 vim.api.nvim_create_autocmd({ "BufLeave", "FocusLost" }, {
   group = auto_save,
   desc = "Auto-save on leaving buffer or losing focus",

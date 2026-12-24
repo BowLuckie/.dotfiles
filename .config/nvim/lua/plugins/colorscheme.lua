@@ -22,7 +22,10 @@ return {
       inverse = false, -- invert background for search, diffs, statuslines and errors
       contrast = "", -- can be "hard", "soft" or empty string
       palette_overrides = {},
-      overrides = {},
+      overrides = {
+        Delimiter = { link = "GruvboxOrange" },
+        LegacyPunctuation = { link = "Delimiter" },
+      },
       dim_inactive = false,
       transparent_mode = false,
     },

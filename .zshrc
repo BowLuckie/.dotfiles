@@ -133,8 +133,6 @@ export HYPRLAND_INSTANCE_SIGNATURE=$(
     sed -n 's/^HYPRLAND_INSTANCE_SIGNATURE=//p'
 )
 
-
 alias multibar="$HOME/.dotfiles/.config/hypr/scripts/multibar" 
 
-# NichePods
-export TARGET_BT_MAC="20:F4:D4:47:44:84"
+source ~/.dotfiles/airpods.zsh 2> /dev/null

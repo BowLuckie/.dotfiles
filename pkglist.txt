@@ -82,11 +82,12 @@ reflector
 ripgrep
 rofi
 ruff
-rust
 rust-analyzer
+rustup
 shellcheck
 sl
 socat
+spwn-bin
 steam
 steamdepotdownloader
 strace
