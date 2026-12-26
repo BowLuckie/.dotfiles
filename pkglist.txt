@@ -1,3 +1,5 @@
+alsa-utils
+ardour
 base
 base-devel
 bear
@@ -75,9 +77,11 @@ pipewire-jack
 pipewire-pulse
 prettier
 python-pipx
+qpwgraph
 qt5-wayland
 qt6-wayland
 ranger
+reaper
 reflector
 ripgrep
 rofi
@@ -86,6 +90,7 @@ rust-analyzer
 rustup
 shellcheck
 sl
+snixembed
 socat
 spwn-bin
 steam
@@ -116,6 +121,7 @@ wev
 wiremix
 wlr-randr
 woff2-font-awesome
+wofi
 xdg-desktop-portal-hyprland
 yay
 yay-debug
