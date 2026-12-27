@@ -1,6 +1,6 @@
 window#osd {
   background-color: rgba(40, 40, 40, 0.92);
-  border: 1px solid rgba(254, 128, 25, 0.45);
+  border: 1px solid rgba(168, 153, 132, 0.2);
   border-radius: 999px;
   padding: 0px;
   transition: all 400ms ease-in-out;
@@ -11,7 +11,7 @@ window#osd {
 }
 
 image {
-  color: #d5c4a1;
+  color: #a89984;
   transition: all 400ms ease-in-out;
 }
 
@@ -34,7 +34,7 @@ progressbar trough {
 }
 
 progressbar progress {
-  background-color: #d65d0e;
+  background-color: #a89984;
   border-radius: 999px;
   min-height: 4px;
   transition: all 400ms ease-in-out;
