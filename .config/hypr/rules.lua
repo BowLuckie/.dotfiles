@@ -33,26 +33,31 @@ hl.window_rule({
 	float = true,
 })
 
-hl.workspace_rule({
-	workspace = "1",
-	monitor = "HDMI-A-1",
-	default = true,
-	persistent = true,
-})
+local has_hdmi = hl.get_monitor("HDMI-A-1") ~= nil
+local has_dp = hl.get_monitor("DP-2") ~= nil
 
-hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1", persistent = true })
-hl.workspace_rule({ workspace = "3", monitor = "HDMI-A-1", persistent = true })
-hl.workspace_rule({ workspace = "4", monitor = "HDMI-A-1", persistent = true })
+if has_hdmi and has_dp then
+	hl.workspace_rule({
+		workspace = "1",
+		monitor = "HDMI-A-1",
+		default = true,
+		persistent = true,
+	})
 
-hl.workspace_rule({
-	workspace = "5",
-	monitor = "DP-2",
-	default = true,
-	persistent = true,
-})
+	hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1", persistent = true })
+	hl.workspace_rule({ workspace = "3", monitor = "HDMI-A-1", persistent = true })
+	hl.workspace_rule({ workspace = "4", monitor = "HDMI-A-1", persistent = true })
 
-hl.workspace_rule({ workspace = "6", monitor = "DP-2", persistent = true })
-hl.workspace_rule({ workspace = "7", monitor = "DP-2", persistent = true })
+	hl.workspace_rule({
+		workspace = "5",
+		monitor = "DP-2",
+		default = true,
+		persistent = true,
+	})
+
+	hl.workspace_rule({ workspace = "6", monitor = "DP-2", persistent = true })
+	hl.workspace_rule({ workspace = "7", monitor = "DP-2", persistent = true })
+end
 
 hl.on("window.open", function(w)
 	if w and w.title:match("Special Offers") then

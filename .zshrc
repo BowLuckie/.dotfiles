@@ -1,7 +1,11 @@
 if [[ -z "$WSL_DISTRO_NAME" ]]; then
-    ZSH="$HOME/.oh-my-zsh/"
-    ZSH_CUSTOM="$HOME/.oh-my-zsh/custom"
+    export ZSH="$HOME/.oh-my-zsh"
+    export ZSH_CUSTOM="$ZSH/custom"
+
     ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#a89984"
+
+    typeset -gA ZSH_HIGHLIGHT_STYLES
+    ZSH_HIGHLIGHT_STYLES[comment]='fg=242'
 
     plugins=(
         git
@@ -11,9 +15,7 @@ if [[ -z "$WSL_DISTRO_NAME" ]]; then
         zsh-vi-mode
     )
 
-    source $ZSH/oh-my-zsh.sh
-
-    ZSH_HIGHLIGHT_STYLES[comment]='fg=242'
+    source "$ZSH/oh-my-zsh.sh"
 fi
 
 export LIBINPUT_MODEL_NATURAL_SCROLL=1
@@ -27,28 +29,6 @@ if pacman -Qi yay &>/dev/null; then
 elif pacman -Qi paru &>/dev/null; then
    aurhelper="paru"
 fi
-
-function in {
-    local -a inPkg=("$@")
-    local -a arch=()
-    local -a aur=()
-
-    for pkg in "${inPkg[@]}"; do
-        if pacman -Si "${pkg}" &>/dev/null; then
-            arch+=("${pkg}")
-        else
-            aur+=("${pkg}")
-        fi
-    done
-
-    if [[ ${#arch[@]} -gt 0 ]]; then
-        sudo pacman -S "${arch[@]}"
-    fi
-
-    if [[ ${#aur[@]} -gt 0 ]]; then
-        ${aurhelper} -S "${aur[@]}"
-    fi
-}
 
 alias wqa='exit'
 alias ZZ='exit'
