@@ -57,12 +57,10 @@ git:
     order: topo-order
     showGraph: always
     showWholeGraph: false
-  branchLogCmd: ""
   autoFetch: true
   autoRefresh: true
   fetchAll: true
   parseEmoji: true
-  allBranchesLogCmds: []
 os:
   editPreset: "nvim"
   edit: "nvim {{filename}}"
@@ -71,14 +69,14 @@ os:
   openLink: "xdg-open {{link}}"
 keybinding:
   universal:
-    quit: q
+    quit: [q, <ctrl+c>]
     return: <esc>
     prevItem: k
     nextItem: j
-    prevBlock: h
-    nextBlock: l
-    scrollUpMain: <c-u>
-    scrollDownMain: <c-d>
+    prevBlock: [h, <backtab>]
+    nextBlock: [l, <tab>]
+    scrollUpMain: [<c-u>, K]
+    scrollDownMain: [<c-d>, J]
     gotoTop: <home>
     gotoBottom: <end>
 customCommands: []
