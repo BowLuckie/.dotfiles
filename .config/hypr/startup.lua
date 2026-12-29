@@ -1,8 +1,8 @@
 hl.on("hyprland.start", function()
-    hl.exec_cmd("multibar")
-    hl.exec_cmd("hyprpaper")
-    hl.exec_cmd('hyprctl plugin load "$(realpath ~/Hyprspace/Hyprspace.so)"')
-    hl.exec_cmd("swayosd-server")
+	hl.exec_cmd("multibar")
+	hl.exec_cmd("hyprpaper")
+	hl.exec_cmd('hyprctl plugin load "$(realpath ~/Hyprspace/Hyprspace.so)"')
+	hl.exec_cmd("swayosd-server")
 end)
 
 local home = os.getenv("HOME")
@@ -12,11 +12,11 @@ hl.env("PATH", os.getenv("HOME") .. "/.local/bin:" .. os.getenv("HOME") .. "/bin
 hl.env("PATH", home .. "/.local/bin:" .. home .. "/bin:" .. home .. "/.config/hypr/scripts:/usr/local/bin:/usr/bin")
 
 if hl.plugin.overview then
-    hl.config({
-        plugin = {
-            overview = {
-                overrideGaps = false,
-            },
-        },
-    })
+	hl.config({
+		plugin = {
+			overview = {
+				overrideGaps = false,
+			},
+		},
+	})
 end

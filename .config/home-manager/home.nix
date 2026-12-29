@@ -18,6 +18,7 @@ in
     "hypr".source = link ".config/hypr";
     "rofi".source = link ".config/rofi";
     "swayosd".source = link ".config/swayosd";
+    "mako".source = link ".config/mako";
   };
 
   home.file = {

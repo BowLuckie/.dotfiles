@@ -27,8 +27,7 @@ hl.config({
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("true"))
 
 hl.on("hyprland.start", function()
-	hl.exec_cmd("swaybg -o DP-2 -c '#282828'")
-	hl.exec_cmd("swaybg -o HDMI-A-1 -c '#282828'")
+	hl.exec_cmd("swaybg -c '#282828'")
 
 	hl.exec_cmd(
 		"ghostty --config-default-files=false --config-file=/home/bowluckie/.dotfiles/.config/ghostty/config.ghostty --title=tuigreet -e tuigreet --config /home/bowluckie/.dotfiles/greeter/tuigreet.toml --cmd start-hyprland; "
