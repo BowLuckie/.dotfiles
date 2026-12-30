@@ -108,6 +108,7 @@ hyprland
 hyprpaper
 hyprshutdown
 iagno
+imagemagick
 inotify-tools
 intel-gpu-tools
 intel-media-driver

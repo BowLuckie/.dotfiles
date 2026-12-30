@@ -28,3 +28,11 @@ hl.config({
 		-- damage_blink = true,
 	},
 })
+
+hl.config({
+	input = {
+		touchdevice = {
+			enabled = false,
+		},
+	},
+})
