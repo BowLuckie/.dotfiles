@@ -76,7 +76,6 @@ gnome-boxes
 gnome-builder
 gnome-calls
 gnome-chess
-gnome-keyring
 gnome-mines
 gnome-nibbles
 gnome-robots
@@ -239,7 +238,6 @@ power-profiles-daemon
 powerdevil
 print-manager
 prismlauncher
-proton-vpn-gtk-app
 protonup-qt
 python-pip
 qqc2-breeze-style
